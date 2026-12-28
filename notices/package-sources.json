@@ -1,0 +1,1991 @@
+{
+  "packages": [
+    {
+      "group": "web",
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "project": "https://github.com/react/react",
+      "package_url": "https://www.npmjs.com/package/react/v/19.3.1",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+          "encoding": "utf-8",
+          "bytes": 1088
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "project": "https://github.com/react/react",
+      "package_url": "https://www.npmjs.com/package/react-dom/v/19.3.1",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+          "encoding": "utf-8",
+          "bytes": 1088
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "project": "https://github.com/react/react",
+      "package_url": "https://www.npmjs.com/package/scheduler/v/0.28.0",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+          "encoding": "utf-8",
+          "bytes": 1088
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "three",
+      "version": "0.180.0",
+      "license": "MIT",
+      "project": "https://github.com/mrdoob/three.js",
+      "package_url": "https://www.npmjs.com/package/three/v/0.180.0",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+          "encoding": "utf-8",
+          "bytes": 1081
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "fflate",
+      "version": "0.8.3",
+      "license": "MIT",
+      "project": "https://github.com/101arrowz/fflate",
+      "package_url": "https://www.npmjs.com/package/fflate/v/0.8.3",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551",
+          "encoding": "utf-8",
+          "bytes": 1069
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "license": "ISC",
+      "project": "https://github.com/lucide-icons/lucide",
+      "package_url": "https://www.npmjs.com/package/lucide-react/v/0.468.0",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc",
+          "encoding": "utf-8",
+          "bytes": 880
+        }
+      ]
+    },
+    {
+      "group": "web-build",
+      "name": "vite",
+      "version": "6.4.6",
+      "license": "MIT",
+      "project": "https://github.com/vitejs/vite",
+      "package_url": "https://www.npmjs.com/package/vite/v/6.4.6",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "008938a3441801ca3960f8e3ccb4c0738e7996442a53063141d57d3769a7344d",
+          "encoding": "utf-8",
+          "bytes": 115624
+        }
+      ]
+    },
+    {
+      "group": "web",
+      "name": "occt-import-js",
+      "version": "0.0.23",
+      "license": "LGPL-2.1",
+      "source": "https://github.com/kovacsv/occt-import-js/tree/c2148e54b456b571238d35cac037d304053d64b2",
+      "source_archive": "occt-import-js-0.0.23.tar.gz",
+      "source_sha256": "2bd3799b2ac56cbf3f0df6300a51c8890e137bd001462702b356f621e33ff192",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+          "encoding": "utf-8",
+          "bytes": 26526
+        }
+      ],
+      "runtime_sha256": {
+        "occt-import-js.wasm": "33391fc9d94ea5c869a6718488bf0a9a464222bac9bdc764dfe1690cef281952",
+        "occt-import-js.js": "8b090be386bc8ffba32222aa19f38742ae8ed35707819beb7f8ab4938a28c97a"
+      }
+    },
+    {
+      "group": "web",
+      "name": "Open CASCADE Technology",
+      "version": "7.6.1",
+      "license": "LGPL-2.1 with Open CASCADE exception 1.0",
+      "source": "https://github.com/Open-Cascade-SAS/OCCT/tree/d2abb6d844231cb8f29be6894440874a4700e4a5",
+      "source_archive": "OCCT-d2abb6d8.tar.gz",
+      "source_sha256": "2715d89a1bc44dfd34dab88f729c445ea93f6b57d6539b0c89614a80ae144a6c",
+      "notices": [
+        {
+          "file": "LICENSE_LGPL_21.txt",
+          "sha256": "e237fa56668030e928551ddd60f05df5fe957f75eab874bbd017e085ed722e7c",
+          "encoding": "utf-8",
+          "bytes": 26434
+        },
+        {
+          "file": "OCCT_LGPL_EXCEPTION.txt",
+          "sha256": "04580a884ea6cea294402649ff7b5cbb167d47462d1340a4ed33e550db10a81b",
+          "encoding": "utf-8",
+          "bytes": 663
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/annotated-doc/0.0.7/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "fff170779a6acbf65abdb405c087f1cee1786691e4a96a4034517e4a504a0cdf",
+          "encoding": "utf-8",
+          "bytes": 1086
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "annotated-types",
+      "version": "0.9.0",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/annotated-types/0.9.0/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d",
+          "encoding": "utf-8",
+          "bytes": 1083
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "anyio",
+      "version": "4.16.0",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/anyio/4.16.0/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0",
+          "encoding": "utf-8",
+          "bytes": 1081
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license": "MPL-2.0",
+      "package_url": "https://pypi.org/project/certifi/2026.11.20/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+          "encoding": "utf-8",
+          "bytes": 989
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "click",
+      "version": "8.5.1",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/click/8.5.1/",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d",
+          "encoding": "utf-8",
+          "bytes": 1475
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "fastapi",
+      "version": "0.169.1",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/fastapi/0.169.1/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e",
+          "encoding": "utf-8",
+          "bytes": 1086
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/h11/0.16.0/",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "37db5bb85926db28a427a25867f10b1232003aea1be69ccb851138adb8e6f361",
+          "encoding": "utf-8",
+          "bytes": 1124
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/httpcore/1.0.9/",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "fdcb59154c74cbaba16a11242f7740bea9f23d6feb5547917d8c5f94a80392a5",
+          "encoding": "utf-8",
+          "bytes": 1518
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "httpx",
+      "version": "0.29.0",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/httpx/0.29.0/",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "4ec59d544f12b5f539a3a716fd321ac58ccd8030b465221f2c880200cdf28d8d",
+          "encoding": "utf-8",
+          "bytes": 1508
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "idna",
+      "version": "3.22",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/idna/3.22/",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+          "encoding": "utf-8",
+          "bytes": 1541
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "numpy",
+      "version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "package_url": "https://pypi.org/project/numpy/2.5.5/",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "8c3433f4b8b93e30a2b54a376ef8d0576a3e1e8d14b14eb288da0a75e0c99627",
+          "encoding": "utf-8",
+          "bytes": 45809
+        },
+        {
+          "file": "numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec",
+          "encoding": "utf-8",
+          "bytes": 1018
+        },
+        {
+          "file": "numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98",
+          "encoding": "utf-8",
+          "bytes": 690
+        },
+        {
+          "file": "numpy/_core/src/highway/LICENSE",
+          "sha256": "e340270d4f64384569a91d546acb5b094d69ce47f0c015db77abb74dc6f815af",
+          "encoding": "utf-8",
+          "bytes": 20785
+        },
+        {
+          "file": "numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+          "sha256": "f7b14309e5f54e5022b26448eefd419988ada2aec01d3c1162d84a0ea8f21f2c",
+          "encoding": "utf-8",
+          "bytes": 1414
+        },
+        {
+          "file": "numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910",
+          "encoding": "utf-8",
+          "bytes": 1514
+        },
+        {
+          "file": "numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9",
+          "encoding": "utf-8",
+          "bytes": 1543
+        },
+        {
+          "file": "numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056",
+          "encoding": "utf-8",
+          "bytes": 1498
+        },
+        {
+          "file": "numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55",
+          "encoding": "utf-8",
+          "bytes": 2266
+        },
+        {
+          "file": "numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6",
+          "encoding": "utf-8",
+          "bytes": 1593
+        },
+        {
+          "file": "numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f",
+          "encoding": "utf-8",
+          "bytes": 3511
+        },
+        {
+          "file": "numpy/random/src/distributions/LICENSE.md",
+          "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face",
+          "encoding": "utf-8",
+          "bytes": 2745
+        },
+        {
+          "file": "numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156",
+          "encoding": "utf-8",
+          "bytes": 2926
+        },
+        {
+          "file": "numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918",
+          "encoding": "utf-8",
+          "bytes": 1154
+        },
+        {
+          "file": "numpy/random/src/philox/LICENSE.md",
+          "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800",
+          "encoding": "utf-8",
+          "bytes": 1509
+        },
+        {
+          "file": "numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f",
+          "encoding": "utf-8",
+          "bytes": 1226
+        },
+        {
+          "file": "numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9",
+          "encoding": "utf-8",
+          "bytes": 332
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "opentelemetry-api",
+      "version": "1.46.2",
+      "license": "Apache-2.0",
+      "package_url": "https://pypi.org/project/opentelemetry-api/1.46.2/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "encoding": "utf-8",
+          "bytes": 11357
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/pydantic/2.14.4/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3",
+          "encoding": "utf-8",
+          "bytes": 1129
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/pydantic_core/2.50.5/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a",
+          "encoding": "utf-8",
+          "bytes": 1080
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "starlette",
+      "version": "1.11.2",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/starlette/1.11.2/",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+          "encoding": "utf-8",
+          "bytes": 1518
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "package_url": "https://pypi.org/project/typing_extensions/4.16.0/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "encoding": "utf-8",
+          "bytes": 13936
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "package_url": "https://pypi.org/project/typing-inspection/0.4.5/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3",
+          "encoding": "utf-8",
+          "bytes": 1090
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "uvicorn",
+      "version": "0.58.0",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/uvicorn/0.58.0/",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "efe1acf3e62fb99c288b0ec73e5a773b7268ef4320fe757ea994214e4b63c371",
+          "encoding": "utf-8",
+          "bytes": 1526
+        }
+      ]
+    },
+    {
+      "group": "python",
+      "name": "websockets",
+      "version": "16.1.1",
+      "license": "BSD-3-Clause",
+      "package_url": "https://pypi.org/project/websockets/16.1.1/",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8",
+          "encoding": "utf-8",
+          "bytes": 1514
+        }
+      ]
+    },
+    {
+      "group": "solver",
+      "name": "SPARTA",
+      "version": "27 Aug 2026",
+      "source": "https://github.com/sparta/sparta/tree/95b9abaa8bd548991cc3c3f1c58b34722f7ade74",
+      "source_sha256": "9f02e90d46c4ce44dca761d1ebe630d529d569829316b5875f4d2519ff38d1c0",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "c5186abe32a9221088c8a87e9a762e7cd6f1f38a888943325e43b9d666035b29",
+          "encoding": "utf-8",
+          "bytes": 17771
+        }
+      ]
+    },
+    {
+      "group": "solver",
+      "name": "Kokkos",
+      "version": "5.0.2",
+      "source": "https://github.com/sparta/sparta/tree/95b9abaa8bd548991cc3c3f1c58b34722f7ade74/lib/kokkos",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "c12f32e613739e0207af038b17b4caba7d6299263dadfe85272396c114ee35d4",
+          "encoding": "utf-8",
+          "bytes": 12887
+        }
+      ]
+    },
+    {
+      "group": "solver",
+      "name": "MPICH",
+      "version": "5.0.2",
+      "project": "https://github.com/pmodels/mpich",
+      "package_url": "https://pypi.org/project/mpich/5.0.2/",
+      "wheel": "mpich-5.0.2-py3-none-manylinux_2_28_x86_64.whl",
+      "wheel_sha256": "8fed465ebff269ea2ebac179a25de02671ddf8df476e0f115be089015015cfd4",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "60fc73dd0d561c98aa1987fcd68c57be2fcb55add62ad69d3a35f42e10967399",
+          "encoding": "utf-8",
+          "bytes": 1893
+        },
+        {
+          "file": "LICENSE.hwloc",
+          "sha256": "d79a936a42f3c6cb7c8375a023d43f4435f4664d3a5a2ea6b4623cff83c7fc06",
+          "encoding": "utf-8",
+          "bytes": 2552
+        },
+        {
+          "file": "LICENSE.json-c",
+          "sha256": "74c1e6ca5eba76b54d0ad00d4815c8315c1b3bc45ff99de61d103dc92486284c",
+          "encoding": "utf-8",
+          "bytes": 2205
+        },
+        {
+          "file": "LICENSE.ofi",
+          "sha256": "09fcf3e28e57cdb62f027bcfad63a9859740209aaac33f80da8b72d30a4ee036",
+          "encoding": "utf-8",
+          "bytes": 19859
+        },
+        {
+          "file": "LICENSE.ucx",
+          "sha256": "ebb5c7fa3d2e20fbee5431a975c7196779647490324dc2346cc561f0f044048d",
+          "encoding": "utf-8",
+          "bytes": 2291
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "_openmp_mutex",
+      "version": "4.5",
+      "license": "BSD-3-Clause",
+      "build": "20_gnu",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda",
+      "package_sha256": "1dd3fffd892081df9726d7eb7e0dea6198962ba775bd88842135a4ddb4deb3c9",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "344c439ba60e5db75f0c894fdd22e3445db089b3bd936806bdf128c0016c12c7",
+          "encoding": "utf-8",
+          "bytes": 1508
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "binutils_impl_linux-64",
+      "version": "2.46.1",
+      "license": "GPL-3.0-only",
+      "build": "bootstrap_h59bd682_3",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-bootstrap_h59bd682_3.conda",
+      "package_sha256": "25fda232057382eae721adf516d236b34cd40449f54e386501af2c5b34dfeb7e",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+          "encoding": "utf-8",
+          "bytes": 18002
+        },
+        {
+          "file": "COPYING.LIB",
+          "sha256": "56bdea73b6145ef6ac5259b3da390b981d840c24cb03b8e1cbc678de7ecfa18d",
+          "encoding": "utf-8",
+          "bytes": 25291
+        },
+        {
+          "file": "COPYING3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "COPYING3.LIB",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+          "encoding": "utf-8",
+          "bytes": 7639
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "binutils_linux-64",
+      "version": "2.46.1",
+      "license": "GPL-3.0-only",
+      "build": "bootstrap_h4852527_3",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/binutils_linux-64-2.46.1-bootstrap_h4852527_3.conda",
+      "package_sha256": "c9b0d033adf1b3e83b15b0f6b6d6505a3ef8fbe67560033769ec8ea6a9aca1ab",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+          "encoding": "utf-8",
+          "bytes": 18002
+        },
+        {
+          "file": "COPYING.LIB",
+          "sha256": "56bdea73b6145ef6ac5259b3da390b981d840c24cb03b8e1cbc678de7ecfa18d",
+          "encoding": "utf-8",
+          "bytes": 25291
+        },
+        {
+          "file": "COPYING3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "COPYING3.LIB",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+          "encoding": "utf-8",
+          "bytes": 7639
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "bzip2",
+      "version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "build": "hda65f42_10",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda",
+      "package_sha256": "1a0d382c515ebf55f8ee1f38c8b81bc95af5c2acc42ad53b66bc5df932032f96",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3",
+          "encoding": "utf-8",
+          "bytes": 1896
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "c-ares",
+      "version": "1.34.9",
+      "license": "MIT",
+      "build": "hebe6cf0_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/c-ares-1.34.9-hebe6cf0_0.conda",
+      "package_sha256": "bd95dd25b80b5c4faf5349542377bf89b2794e23d0f7aa7f1c431e4f3b633f3c",
+      "notices": [
+        {
+          "file": "LICENSE.md",
+          "sha256": "460f5e768fda3752ca2169a95df062578a10fb126bfd65f3b9b1a1bed2f84807",
+          "encoding": "utf-8",
+          "bytes": 1211
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "ca-certificates",
+      "version": "2026.11.20",
+      "license": "ISC",
+      "build": "hbd8a1cb_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/ca-certificates-2026.11.20-hbd8a1cb_0.conda",
+      "package_sha256": "8c104262bf331b14478e36c6cedd63b558d4b7ff96f218742a91878353edeed1",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+          "encoding": "utf-8",
+          "bytes": 989
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cmake",
+      "version": "4.5.1",
+      "license": "BSD-3-Clause",
+      "build": "h35f8eb4_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/cmake-4.5.1-h35f8eb4_1.conda",
+      "package_sha256": "ac964d8ac84ae6417d7422a10aec6b5634e9c7ae931b0aa45d7d82167f890249",
+      "notices": [
+        {
+          "file": "LICENSE.rst",
+          "sha256": "4382e7c1879ac90e3f101a395d23846fa4dbcaa1eed7265b43681e348754825d",
+          "encoding": "utf-8",
+          "bytes": 1498
+        },
+        {
+          "file": "Utilities/cmcppdap/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "encoding": "utf-8",
+          "bytes": 11358
+        },
+        {
+          "file": "Utilities/cmjsoncpp/LICENSE",
+          "sha256": "cec0db5f6d7ed6b3a72647bd50aed02e13c3377fd44382b96dc2915534c042ad",
+          "encoding": "utf-8",
+          "bytes": 2714
+        },
+        {
+          "file": "Utilities/cmlibarchive/COPYING",
+          "sha256": "30e556b3959e3985d66efefec5eaac51d4995053caa1d3cffe6eb916f146f229",
+          "encoding": "utf-8",
+          "bytes": 3089
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cccl",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cccl-12.6.77-0.conda",
+      "package_sha256": "ef55dda3b268ba27c74a36c923772fb2f88adc23ce6372684ea395840e55abbc",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cccl_linux-64",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-cccl_linux-64-12.6.77-0.conda",
+      "package_sha256": "448834e3748e32829a8c968b1bd84bb27cbc707c75f093d81b00ac7e1e9fd719",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-crt-dev_linux-64",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-crt-dev_linux-64-12.6.85-0.conda",
+      "package_sha256": "d5a996fcc28bce09fcc14303e62e86ebfb603afa2467c7ce93042827eed5adc8",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-crt-tools",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-crt-tools-12.6.85-0.conda",
+      "package_sha256": "1144e266db1ac46e30ce1100f67e02154414aaf6d86eba1bc820805d2a3f1f90",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-12.6.77-0.conda",
+      "package_sha256": "66011175a81c0b25a3a0f56b182be15c3c1d394093c1ff08dcd695e297f7dd05",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart-dev",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-dev-12.6.77-0.conda",
+      "package_sha256": "bc0b567fba7b752f667179713baa61307611d2245abfaabbdbfd4f006ca4bfc3",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart-dev_linux-64",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-cudart-dev_linux-64-12.6.77-0.conda",
+      "package_sha256": "8ebe65d6a9d7013040752fa230d3191d39309d34f73e3678ca117123770dc9f2",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart-static",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-static-12.6.77-0.conda",
+      "package_sha256": "cd433be5bf5249dc8bd9fe2f39ef38b9aa3c9eb8f9849ff0e429462139a99a99",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart-static_linux-64",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-cudart-static_linux-64-12.6.77-0.conda",
+      "package_sha256": "66aca33b0b51e5bf5c47399c5570d075aeea402a633da43cf330963c4abd521b",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-cudart_linux-64",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-cudart_linux-64-12.6.77-0.conda",
+      "package_sha256": "6f3bef35267b553a7843ae65fad49d7aa1b05c44ca9219f686890355d9089eb2",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-driver-dev_linux-64",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-driver-dev_linux-64-12.6.77-0.conda",
+      "package_sha256": "30d360f1d2bbfd6e99b6e5ef9f35d8bfe86889a076748db88d2b476ac0232703",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvcc",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvcc-12.6.85-0.conda",
+      "package_sha256": "41be6955a22d67876821b275be93bfc7d096e1de330d7a2ebc5a1f26ad329306",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvcc-dev_linux-64",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-nvcc-dev_linux-64-12.6.85-0.conda",
+      "package_sha256": "427dd14158e5759f39b79e1c462bf47f864e6bb1aff374aa8a0e167eb443eb4f",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvcc-impl",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvcc-impl-12.6.85-0.conda",
+      "package_sha256": "a8604f831fef6308c034f26d00c7c3ca53076acc42fb6930eb2f0298c518450c",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvcc-tools",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvcc-tools-12.6.85-0.conda",
+      "package_sha256": "2b32669e546e99382c2d27c99c88ed7172599b0463abd37efc5089611a327301",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvcc_linux-64",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvcc_linux-64-12.6.85-0.conda",
+      "package_sha256": "b3606b4207029e63b901eb9d8184b26663db2cbc91d116b1d7945bec2b27e2f1",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvtx",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvtx-12.6.77-0.conda",
+      "package_sha256": "67f0de1bc11df35f42487425e5b8c07bbdfb04a0324c4f825bddcf351af57a2c",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvtx-dev",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvtx-dev-12.6.77-0.conda",
+      "package_sha256": "6582a49461439842a70a38c681a2f5a4b58091a1bbdc4adb7dc8f5b83631dc74",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvvm-dev_linux-64",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-nvvm-dev_linux-64-12.6.85-0.conda",
+      "package_sha256": "9adbc67a1807c9a166e84aec223b714dca2e79665959d5cfdf269f83b9b6804e",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvvm-impl",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvvm-impl-12.6.85-0.conda",
+      "package_sha256": "18aaebe4dc8fe5077964519edd8c28a040be5f3bed8c81c64a274ad1a1e8edb1",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-nvvm-tools",
+      "version": "12.6.85",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvvm-tools-12.6.85-0.conda",
+      "package_sha256": "1fb6c91a79f98d08c6397832fd39bddd4b4fd60c9706ec2147334f20e85dc2d2",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-profiler-api",
+      "version": "12.6.77",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "0",
+      "package_url": "https://conda.anaconda.org/nvidia/linux-64/cuda-profiler-api-12.6.77-0.conda",
+      "package_sha256": "3a03d710bf0504b9685d30f425c44ffa7b64f04e9a1924a8459e90ecb3d5a266",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "cuda-version",
+      "version": "12.6",
+      "license": "LicenseRef-NVIDIA-End-User-License-Agreement",
+      "build": "3",
+      "package_url": "https://conda.anaconda.org/nvidia/noarch/cuda-version-12.6-3.conda",
+      "package_sha256": "8bc0cef23e0d09db7ef1daf074085e617dd0782939ff6a8bf534eb9a96631bf8",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "e2c71babfd18a8e69542dd7e9ca018f9caa438094001a58e6bc4d8c999bf0d07",
+          "encoding": "utf-8",
+          "bytes": 63021
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "gcc_impl_linux-64",
+      "version": "12.4.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h26ba24d_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-12.4.0-h26ba24d_2.conda",
+      "package_sha256": "635cd3d70ca6f4c3ad3f4b5837b5badb058f2416392592bd5914aa805f0bc28e",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "gcc_linux-64",
+      "version": "12.4.0",
+      "license": "BSD-3-Clause",
+      "build": "h6b7512a_10",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/gcc_linux-64-12.4.0-h6b7512a_10.conda",
+      "package_sha256": "004d2ed6a3fc79452dec4c6cac556d0b26cf2457d33c4ace95beed4e6e832b55",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e5ef2fd3fe8c32bac6f119d43def1a899c919057ab4a4c270e4643a23b491cae",
+          "encoding": "utf-8",
+          "bytes": 1581
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "gxx_impl_linux-64",
+      "version": "12.4.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h3ff227c_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/gxx_impl_linux-64-12.4.0-h3ff227c_2.conda",
+      "package_sha256": "548987d77c5d6d648c1166e9a1eb810032f25fb1d61692a0a5a072db126e5f3f",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "gxx_linux-64",
+      "version": "12.4.0",
+      "license": "BSD-3-Clause",
+      "build": "h8489865_10",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/gxx_linux-64-12.4.0-h8489865_10.conda",
+      "package_sha256": "6ea7b3957ace8960347069f032851a66755b785a5e34cd845c1b6b1e649b686e",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e5ef2fd3fe8c32bac6f119d43def1a899c919057ab4a4c270e4643a23b491cae",
+          "encoding": "utf-8",
+          "bytes": 1581
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "icu",
+      "version": "79.1",
+      "license": "MIT",
+      "build": "py314hb486520_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/icu-79.1-py314hb486520_0.conda",
+      "package_sha256": "9a339bedff62e63bb949383edc656956abef1f23663c879f7fcb66a004a18ef9",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e09827667e0bb3c808b2a463548ba814a5e6249b67353234d70c8dfc2bcc417d",
+          "encoding": "utf-8",
+          "bytes": 27718
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "kernel-headers_linux-64",
+      "version": "4.18.0",
+      "license": "LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later",
+      "build": "he073ed8_9",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-4.18.0-he073ed8_9.conda",
+      "package_sha256": "41557eeadf641de6aeae49486cef30d02a6912d8da98585d687894afd65b356a",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "105aa57e8f8b2fe8e4ace9556174cc216e89dac31287c08b94c2abb7fbe8998b",
+          "encoding": "utf-8",
+          "bytes": 1581
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "keyutils",
+      "version": "1.6.3",
+      "license": "LGPL-2.1-or-later",
+      "build": "h7cc23a3_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/keyutils-1.6.3-h7cc23a3_1.conda",
+      "package_sha256": "dd053c96dcb0dcfd59422aefea9d2fe937a190167f34fba7893ec1e10a7e8963",
+      "notices": [
+        {
+          "file": "LICENCE.LGPL",
+          "sha256": "0d15593e3a8ad90917f8509b5ac1e4b5e5d196434a68029aa9dc0858a4a4c521",
+          "encoding": "utf-8",
+          "bytes": 26450
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "krb5",
+      "version": "1.22.2",
+      "license": "MIT",
+      "build": "hbc21106_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/krb5-1.22.2-hbc21106_2.conda",
+      "package_sha256": "2a5c38c85e63df84c4e69ee71439841ce570d259ae3060627bb9a49a938d66f4",
+      "notices": [
+        {
+          "file": "doc/notice.rst",
+          "sha256": "35a540e57bd0c22f1a5c8262dac9f80b1b440ce249db8d2d02604c800149b52e",
+          "encoding": "utf-8",
+          "bytes": 62479
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "ld_impl_linux-64",
+      "version": "2.46.1",
+      "license": "GPL-3.0-only",
+      "build": "bootstrap_ha15bf96_3",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda",
+      "package_sha256": "c3111ef2fcc5372d3c9fc36116f571107f7cd5de94a0f443a803fc037a5aeea7",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c",
+          "encoding": "utf-8",
+          "bytes": 18002
+        },
+        {
+          "file": "COPYING.LIB",
+          "sha256": "56bdea73b6145ef6ac5259b3da390b981d840c24cb03b8e1cbc678de7ecfa18d",
+          "encoding": "utf-8",
+          "bytes": 25291
+        },
+        {
+          "file": "COPYING3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "COPYING3.LIB",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c",
+          "encoding": "utf-8",
+          "bytes": 7639
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libcurl",
+      "version": "8.23.0",
+      "license": "curl",
+      "build": "h4c5f8ca_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libcurl-8.23.0-h4c5f8ca_1.conda",
+      "package_sha256": "470718f438e3498039079d33bedfaa1fa2d404d054fc47f5d600512b112c4ebe",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "82f2f4427d6545ee5aaac4f0b80428da6cc8ba41c2cf5da3a03680ec327b9681",
+          "encoding": "utf-8",
+          "bytes": 1088
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libedit",
+      "version": "3.1.20260512",
+      "license": "BSD-2-Clause",
+      "build": "pl5321h373387f_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda",
+      "package_sha256": "45301f14f4eb66da57cfaf2d265f3eeee73f8b07e99614ee3afc5b26eea91126",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "9da6c9c74987a36c84302982799d17d2f748ba1c1c0c471425716173c1d07649",
+          "encoding": "utf-8",
+          "bytes": 1615
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libev",
+      "version": "4.33",
+      "license": "BSD-2-Clause OR GPL-2.0-or-later",
+      "build": "h280c20c_3",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda",
+      "package_sha256": "e4418f68d01a6307c4431b585c71b584f40189877364e542ee87deb777f5e85b",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "c4dd1a5bc38b041a320b93c5d6c08f5c41a63f2ce718ee16cfcb757fad448199",
+          "encoding": "utf-8",
+          "bytes": 2055
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libexpat",
+      "version": "2.11.0",
+      "license": "MIT",
+      "build": "hd2095e1_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda",
+      "package_sha256": "f81a13d80aa62aa6cba1ab54cce5262eea4f2a05979a0c35d0fe979f0ea94600",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+          "encoding": "utf-8",
+          "bytes": 1144
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libffi",
+      "version": "3.7.0",
+      "license": "MIT",
+      "build": "h81df57d_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda",
+      "package_sha256": "c8c7583ef063bc3c430f1d48298e5ad24f796a35c22ed5b14183325825a61106",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c",
+          "encoding": "utf-8",
+          "bytes": 1132
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libgcc",
+      "version": "16.2.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "ha9f2e26_7",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda",
+      "package_sha256": "e031634c3a928f9594eba868bc46ef5230d6571a364a0c63215b06c4563bfcea",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libgcc-devel_linux-64",
+      "version": "12.4.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h1762d19_102",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/libgcc-devel_linux-64-12.4.0-h1762d19_102.conda",
+      "package_sha256": "4f8486faaa5696a4115a621100acda0f64b49631f2c4bc6046e0f72496348d76",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libgcc-ng",
+      "version": "16.2.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h69a702a_7",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgcc-ng-16.2.0-h69a702a_7.conda",
+      "package_sha256": "03b54d7008de080a17cc2174b0e4acd6d06e1c981b2eb19846f46d8f59966034",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libgomp",
+      "version": "16.2.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "he0feb66_7",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7.conda",
+      "package_sha256": "92a0bb350c7be6a4eedcb4e111c60aefd176018e6b1c009a6e025dbe9bbcd758",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "liblzma",
+      "version": "5.8.3",
+      "license": "0BSD",
+      "build": "hb03c661_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/liblzma-5.8.3-hb03c661_1.conda",
+      "package_sha256": "9787df8c22a59c9a70d3e5a10db9ad663485e75e9ccc3f09bd092cb7b95e0dab",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8",
+          "encoding": "utf-8",
+          "bytes": 3119
+        },
+        {
+          "file": "COPYING.0BSD",
+          "sha256": "0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1",
+          "encoding": "utf-8",
+          "bytes": 607
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libnghttp2",
+      "version": "1.71.0",
+      "license": "MIT",
+      "build": "hc5e5977_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libnghttp2-1.71.0-hc5e5977_0.conda",
+      "package_sha256": "a4386712ad6d5bc18943b198407c39e2f8ae2fa9c6418bb37bba96f1d382f109",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "6b94f3abc1aabd0c72a7c7d92a77f79dda7c8a0cb3df839a97890b4116a2de2a",
+          "encoding": "utf-8",
+          "bytes": 1156
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libnsl",
+      "version": "2.0.1",
+      "license": "LGPL-2.1-only",
+      "build": "hb9d3cd8_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libnsl-2.0.1-hb9d3cd8_1.conda",
+      "package_sha256": "927fe72b054277cde6cb82597d0fcf6baf127dcbce2e0a9d8925a68f1265eef5",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "encoding": "utf-8",
+          "bytes": 26530
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libpsl",
+      "version": "0.23.1",
+      "license": "MIT",
+      "build": "h7fe8442_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libpsl-0.23.1-h7fe8442_2.conda",
+      "package_sha256": "68d48a7cd3e0fc8d7980dd13467d5a2dc937c09f68ccee53b9b0c5a4f569db58",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e7c9f0d8498d28a360a7e8293ea70fd7bd952955b636938322c13d60a03b5a45",
+          "encoding": "utf-8",
+          "bytes": 1126
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libpython",
+      "version": "3.12.16",
+      "license": "Python-2.0",
+      "build": "ha57cdbe_0_cpython",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libpython-3.12.16-ha57cdbe_0_cpython.conda",
+      "package_sha256": "71126cad347dfd1be645b1207baa3729e64f055edb5f785dadeb84872480a015",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "encoding": "utf-8",
+          "bytes": 13936
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libsanitizer",
+      "version": "12.4.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "ha732cd4_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libsanitizer-12.4.0-ha732cd4_2.conda",
+      "package_sha256": "d9a23eee55fc2a901e67565c328c37e7c2336ca805d985ad4a67b7837fb4e40a",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libsqlite",
+      "version": "3.54.1",
+      "license": "blessing",
+      "build": "hf739112_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libsqlite-3.54.1-hf739112_1.conda",
+      "package_sha256": "4166191b6e9322e8ea124400b7f063aba317ef46d4873f82ef472734f91ddd8c",
+      "notices": [],
+      "source": "https://www.sqlite.org/src/dir?ci=trunk",
+      "notice_url": "https://www.sqlite.org/copyright.html"
+    },
+    {
+      "group": "toolchain",
+      "name": "libssh2",
+      "version": "1.11.1",
+      "license": "BSD-3-Clause",
+      "build": "h6154650_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libssh2-1.11.1-h6154650_1.conda",
+      "package_sha256": "7e463000fa1cba3f3a6597b776f6ab301d425a96e3bc20d0d9d76a3b9f237aa3",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "f7f9633cf9ff2f1333f3d7ce46973a8716a4d2a2815ad56f30d437d5fea7bafe",
+          "encoding": "utf-8",
+          "bytes": 1959
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libstdcxx",
+      "version": "16.2.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h934c35e_7",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda",
+      "package_sha256": "fa7018298629fc429971fffd6ecba3d27a7b02e4e890d6a93ea01ffebe8cb745",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libstdcxx-devel_linux-64",
+      "version": "12.4.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "h1762d19_102",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/libstdcxx-devel_linux-64-12.4.0-h1762d19_102.conda",
+      "package_sha256": "5e86d884d6877ce428d90a484cdc66d5968bf81dc189393239c43fe9b831da7d",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libstdcxx-ng",
+      "version": "16.2.0",
+      "license": "GPL-3.0-only WITH GCC-exception-3.1",
+      "build": "hdf11a46_7",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libstdcxx-ng-16.2.0-hdf11a46_7.conda",
+      "package_sha256": "337f481db36cc357884f05f404ccd1b3a7e0fc1ee48ec5c884e4281d213bc863",
+      "notices": [
+        {
+          "file": "GNU GPL version 3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        },
+        {
+          "file": "RUNTIME.LIBRARY.EXCEPTION",
+          "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74",
+          "encoding": "utf-8",
+          "bytes": 3324
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libuuid",
+      "version": "2.42.4",
+      "license": "BSD-3-Clause",
+      "build": "hcfc3c73_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda",
+      "package_sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+          "encoding": "utf-8",
+          "bytes": 18092
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libuv",
+      "version": "1.52.1",
+      "license": "MIT",
+      "build": "h280c20c_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libuv-1.52.1-h280c20c_1.conda",
+      "package_sha256": "67761d0206f84140047a367eaf9befe03a7e157a29ee25aee0047b40801cc6b6",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "16de0c32b265cb7d46a6d3bd614f259dd4d693a5e26b3407b04aae8d73041f0c",
+          "encoding": "utf-8",
+          "bytes": 1079
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libxcrypt",
+      "version": "4.4.38",
+      "license": "LGPL-2.1-or-later",
+      "build": "h280c20c_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libxcrypt-4.4.38-h280c20c_0.conda",
+      "package_sha256": "f7e9292dd219a6435bbb1223da9586c3e70d66d169c5a92f08db3f2127df04e9",
+      "notices": [
+        {
+          "file": "COPYING.LIB",
+          "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+          "encoding": "utf-8",
+          "bytes": 26530
+        },
+        {
+          "file": "LICENSING",
+          "sha256": "f9b48b0bc67a92b752780710aa774cf08b62ec2ebaa3f4aebd00069fba6effd2",
+          "encoding": "utf-8",
+          "bytes": 5717
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "libzlib",
+      "version": "1.3.2",
+      "license": "Zlib",
+      "build": "h25fd6f3_3",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/libzlib-1.3.2-h25fd6f3_3.conda",
+      "package_sha256": "eb8a0db0aa570124f7d2a93d7c7f596e3390df5e047818d873baad32985fc736",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+          "encoding": "utf-8",
+          "bytes": 1002
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "ncurses",
+      "version": "6.6",
+      "license": "X11 AND BSD-3-Clause",
+      "build": "hdb14827_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/ncurses-6.6-hdb14827_1.conda",
+      "package_sha256": "5d46557214ed184381dafe835b7c94a474a1c3b307a08a250b1ea4779b44ffb3",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "708999f95527e1ffa670c6fce288c6c600cb477dd04afcc1171422b3dd4ee226",
+          "encoding": "utf-8",
+          "bytes": 1447
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "ninja",
+      "version": "1.13.2",
+      "license": "Apache-2.0",
+      "build": "h171cf75_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/ninja-1.13.2-h171cf75_1.conda",
+      "package_sha256": "2b5f2e865122f9fc0637f520a7cb22e16b9727b2db6761ee16cb5e6404412c81",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "eb7e9ab9690124c5c9f42bdc81383d886a3dede26345b6ed15bbad7caf81f7ea",
+          "encoding": "utf-8",
+          "bytes": 11358
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "openssl",
+      "version": "3.6.5",
+      "license": "Apache-2.0",
+      "build": "h781a0a9_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/openssl-3.6.5-h781a0a9_0.conda",
+      "package_sha256": "9c1533f1cf784f0e250919c0c9762d0b0e6bc727a79290ffb7cea1ceca1d038c",
+      "notices": [
+        {
+          "file": "LICENSE.txt",
+          "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+          "encoding": "utf-8",
+          "bytes": 10175
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "python",
+      "version": "3.12.16",
+      "license": "Python-2.0",
+      "build": "h5f976f7_0_cpython",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/python-3.12.16-h5f976f7_0_cpython.conda",
+      "package_sha256": "a40188b47c3995bc42a33820be4d780af5c11cc295409413fb925549f0abfe92",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+          "encoding": "utf-8",
+          "bytes": 13936
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "readline",
+      "version": "8.3",
+      "license": "GPL-3.0-only",
+      "build": "hd6e31c0_1",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda",
+      "package_sha256": "01b3fe073a66e321970d09e04b388708f8cbdca5cdfbfcb7c9eeb470ad10383d",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "encoding": "utf-8",
+          "bytes": 35147
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "rhash",
+      "version": "1.4.6",
+      "license": "MIT",
+      "build": "hb03c661_2",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/rhash-1.4.6-hb03c661_2.conda",
+      "package_sha256": "186a5b225077ad5f4656966da947d43307101950751ef4a239b455588756b4e1",
+      "notices": [
+        {
+          "file": "COPYING",
+          "sha256": "953e55838353335148c90b5a38a4894292680b1d4c37228ffddddbf18ce54bf5",
+          "encoding": "utf-8",
+          "bytes": 736
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "sysroot_linux-64",
+      "version": "2.28",
+      "license": "LGPL-2.0-or-later AND LGPL-2.0-or-later WITH exceptions AND GPL-2.0-or-later",
+      "build": "h4ee821c_9",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.28-h4ee821c_9.conda",
+      "package_sha256": "c47299fe37aebb0fcf674b3be588e67e4afb86225be4b0d452c7eb75c086b851",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "105aa57e8f8b2fe8e4ace9556174cc216e89dac31287c08b94c2abb7fbe8998b",
+          "encoding": "utf-8",
+          "bytes": 1581
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "tk",
+      "version": "8.6.13",
+      "license": "TCL",
+      "build": "noxft_h1df4ec4_4",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda",
+      "package_sha256": "a1a241d172c1ccab067ba245206dd048bc3c2d1b84504b53c9468e99adfc16a1",
+      "notices": [
+        {
+          "file": "tcl8.6.13/license.terms",
+          "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+          "encoding": "utf-8",
+          "bytes": 2255
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "tzdata",
+      "version": "2026e",
+      "license": "LicenseRef-Public-Domain",
+      "build": "h5d301ff_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/noarch/tzdata-2026e-h5d301ff_0.conda",
+      "package_sha256": "2b7ca858879f183ce2dcc65b300f48a0133d5430550f35b23d80d405a0788dbf",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "0613408568889f5739e5ae252b722a2659c02002839ad970a63dc5e9174b27cf",
+          "encoding": "utf-8",
+          "bytes": 252
+        }
+      ]
+    },
+    {
+      "group": "toolchain",
+      "name": "zstd",
+      "version": "1.6.0",
+      "license": "BSD-3-Clause",
+      "build": "h5c3369b_0",
+      "package_url": "https://conda.anaconda.org/conda-forge/linux-64/zstd-1.6.0-h5c3369b_0.conda",
+      "package_sha256": "9be09472e95d66a2785b4cea74e7705b3da1e31202d5fcf6127aaa4d8557eb61",
+      "notices": [
+        {
+          "file": "LICENSE",
+          "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+          "encoding": "utf-8",
+          "bytes": 1549
+        }
+      ]
+    }
+  ]
+}

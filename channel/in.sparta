@@ -1,0 +1,51 @@
+# SPARTA Studio: 2-D Ar/N2 channel, prescribed reservoir states.
+# SI; depths are referenced to unit out-of-plane length.
+variable rng index 18473
+variable tempK index 300
+variable leftPa index 0.4
+variable rightPa index 0.2
+variable arFrac index 0.70
+variable steps index 100
+variable n2Frac equal 1.0-v_arFrac
+variable rhoL equal v_leftPa/(1.380649e-23*v_tempK)
+variable rhoR equal v_rightPa/(1.380649e-23*v_tempK)
+variable rho0 equal 0.5*(v_rhoL+v_rhoR)
+
+seed ${rng}
+dimension 2
+units si
+boundary o s p
+create_box 0 0.008 0 0.002 -0.0005 0.0005
+create_grid 16 4 1
+species gas.species Ar N2
+global fnum 4.0e11
+mixture base Ar N2 temp ${tempK} nrho ${rho0} vstream 0 0 0
+mixture base Ar frac ${arFrac}
+mixture base N2 frac ${n2Frac}
+mixture base copy feed
+mixture base copy back
+mixture feed nrho ${rhoL}
+mixture back nrho ${rhoR}
+collide vss all gas.vss
+surf_collide wall diffuse ${tempK} 1.0
+bound_modify ylo yhi collide wall
+create_particles base n 0
+fix injectL emit/face feed xlo
+fix injectR emit/face back xhi
+timestep 1e-7
+
+compute flow grid all all n nrho u v w massrho
+compute therm thermal/grid all all temp press
+compute edge boundary all n press mflux
+
+# BEGIN STUDIO OUTPUTS
+fix samples ave/grid all 1 10 10 c_flow[2] c_flow[3] c_flow[4] c_therm[1] c_therm[2]
+dump cells grid all 10 grid.dump id xlo xhi ylo yhi f_samples[*]
+fix walls ave/time 1 10 10 c_edge[*] mode vector file boundary.dat
+# END STUDIO OUTPUTS
+stats 10
+stats_style step time np ncoll nattempt nexit
+# SPARTA-OUTPUT-PLAN {"family":"particles","id":"qaPM","file":"engineer_particles.dump","n":"100","scope":"all","mix":"all","cols":["id","type","vx","vy","x","y"],"threshold":false,"attr":"type","op":"==","value":"1","every":"1","repeat":"10","mode":"scalar","average":"one","window":"2","refs":[],"signature":"59f4cc1b"}
+dump qaPM_dump particle all 100 engineer_particles.dump id type vx vy x y
+# END SPARTA-OUTPUT-PLAN qaPM
+run ${steps}
